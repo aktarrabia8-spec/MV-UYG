@@ -1,5 +1,7 @@
 🎵 MV Uyg
+
 MV Uyg, kullanıcıların müzik dinleme deneyimini tek bir platformda birleştirmek amacıyla geliştirilmiş modern, koyu temalı ve mobil uyumlu bir web uygulamasıdır.
+
 🚀 Özellikler
 •	Çoklu Dil Desteği: Türkçe, İngilizce, Almanca ve İspanyolca arayüz
 •	Hesap ve Erişim: Kullanıcı kayıt ve giriş ekranı
@@ -7,6 +9,7 @@ MV Uyg, kullanıcıların müzik dinleme deneyimini tek bir platformda birleşti
 •	Oynatma Deneyimi: Gelişmiş oynatma kontrolleri, uyku zamanlayıcısı ve dinleme geçmişi
 •	Kişiselleştirme: Favorilere ekleme, çalma listeleri oluşturma ve cihazdan yerel müzik dosyası ekleme
 •	PWA ve Çevrimdışı Kullanım: Service Worker önbelleklemesi ve mobil cihazlara uygulama olarak yüklenebilme
+
 🛠️ Kullanılan Teknolojiler
 •	HTML5 & CSS3
 •	JavaScript (ES6+)
@@ -14,6 +17,7 @@ MV Uyg, kullanıcıların müzik dinleme deneyimini tek bir platformda birleşti
 •	IndexedDB
 •	Firebase (isteğe bağlı entegrasyon)
 •	Progressive Web App (PWA)
+
 📁 Proje Yapısı
 MV-Uyg/
 ├── index.html
