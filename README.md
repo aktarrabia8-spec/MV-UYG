@@ -1,3 +1,5 @@
+https://aktarrabia8-spec.github.io/MV-UYG/
+
 🎵 MV Uyg
 
 MV Uyg, kullanıcıların müzik dinleme deneyimini tek bir platformda birleştirmek amacıyla geliştirilmiş modern, koyu temalı ve mobil uyumlu bir web uygulamasıdır.
